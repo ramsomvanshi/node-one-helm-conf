@@ -1,0 +1,22 @@
+replicaCount: 2
+
+image:
+  repository: vishalkjadhav45/node1
+  tag: "46208345307ac03eb761bf24e2c1640b3b28c340"
+  pullPolicy: IfNotPresent
+
+containerPort: 3000
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 3000
+  nodePort: 30080
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
