@@ -1,9 +1,10 @@
+
 replicaCount: 2
 
 image:
-  repository: vishalkjadhav45/node1
-  tag: "46208345307ac03eb761bf24e2c1640b3b28c340"
-  pullPolicy: IfNotPresent
+  repository: ramsomvanshi/node1
+  tag: "latest"
+  pullPolicy: Always
 
 containerPort: 3000
 
