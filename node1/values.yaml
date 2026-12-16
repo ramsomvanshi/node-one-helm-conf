@@ -1,19 +1,15 @@
 
 replicaCount: 2
-
 image:
   repository: ramsomvanshi/node1
-  tag: "latest"
-  pullPolicy: Always
-
+  tag: "0328cc245136f88342715669ad494a3642d65e45"
+  pullPolicy: IfNotPresent
 containerPort: 3000
-
 service:
   type: NodePort
   port: 80
   targetPort: 3000
   nodePort: 30080
-
 resources:
   requests:
     cpu: 100m
